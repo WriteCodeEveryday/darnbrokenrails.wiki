@@ -1,5 +1,3 @@
-#Welcome to the Darn Broken Rails wiki!
-
 This is the starting page for the wiki, and will deal with setup. Each page will begin with a short blurb about the goal of the page and the "target audience". This specific page will deal with the setup to allow you to download, execute and begin learning from this Project. 
 
 This page has been written at the "technical manager" level, with the assumptions that they 
