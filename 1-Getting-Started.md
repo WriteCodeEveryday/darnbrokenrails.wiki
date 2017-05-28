@@ -37,6 +37,7 @@ The installation process is fairly straight forward but I will be documenting it
 ![Type Applications](http://i.imgur.com/UWSFkRo.png)
 
 6) Drag the Application to the Folder
+You may also drag Github Desktop to the icon bar at the bottom of your Mac's screen to keep it there for easier access.
 ![Drag the Application to the Folder](http://i.imgur.com/UeSUZRI.png)
 
 7) Double Click to Open
@@ -71,5 +72,36 @@ The installation process is fairly straight forward but I will be documenting it
 ![Mission Accomplished](http://i.imgur.com/7xiiz2C.png)
 
 # Updating your Ruby and installing Homebrew
+
+Most modern MacBooks contains a version of Ruby (normally 2.0.0). This version of ruby is ancient but we can upgrade it in order to run modern Ruby on Rails software. In this next section we will perform the following tasks
+1) Install a modern version of ruby
+2) Install Bundler
+
+Before we do, let's have a bit of training to make the following sections easier. We will be "opening a terminal" or "opening a terminal session". Most of the management tasks a developer performs within Rails (creating new pages, doing database work) occur within a "terminal session".
+
+## Opening a terminal session.
+1) Click the Search Icon (the little magnifier)
+
+![Click the Search Icon](http://i.imgur.com/mK3RCPB.png)
+
+2) Type "terminal" and press Enter
+![Type terminal and press Enter](http://i.imgur.com/Jjp0QWe.png)
+
+3) Mission Accomplished.
+You may also drag the Terminal entry in the search results to the icon bar at the bottom of your Mac's screen to keep it there for easier access.
+![Mission Accomplished](http://i.imgur.com/EkRnKXX.png)
+
+## Install a modern version of ruby
+
+Installing a new version of ruby is easy but being able to install multiple versions for testing different projects is even better. We will be doing this with [RVM (Ruby Version Manager)](https://rvm.io/).
+
+1) Open a terminal session
+![Open a terminal session](http://i.imgur.com/EkRnKXX.png)
+
+2) 
+
+## Install Homebrew
+
+## Install Bundler
 
 # Basic linux knowledge
