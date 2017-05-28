@@ -14,4 +14,35 @@ If the previous does not sound like you, maybe you should advance to the next pa
 
 Care will be taken to provide "plain English" documentation, but without using excessive "nerd English".
 
+# Installing Github Desktop
 
+You can download [Github Desktop](https://desktop.github.com/) at the link.
+The installation process is fairly straight forward but I will be documenting it below.
+
+1) Click Download
+
+2) Wait For the Download to Complete
+
+3) Open the File
+
+4) Click the Search Icon
+
+5) Type Applications
+
+6) Drag the Application to the Folder
+
+7) Double Click to Open
+
+8) Click 'Sign into Github'
+
+9) Click 'Sign in Using your Browser'
+
+10) Click 'Authorize Desktop'
+
+11) Mission Accomplished.
+
+# Downloading the Repository
+
+# Updating your Ruby and installing Homebrew
+
+# Basic linux knowledge
