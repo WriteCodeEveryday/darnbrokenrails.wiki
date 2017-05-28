@@ -9,30 +9,30 @@ Care will be taken to provide "plain English" documentation, but this is really 
 
 # bundler-audit output
 
-  Lazaros-MBP:darnbrokenrails lazaroherrera$ bundle-audit
-  Name: devise
-  Version: 2.2.8
-  Advisory: CVE-2015-8314
-  Criticality: Unknown
-  URL: http://blog.plataformatec.com.br/2016/01/improve-remember-me-cookie-expiration-in-devise/
-  Title: Devise Gem for Ruby Unauthorized Access Using Remember Me Cookie
-  Solution: upgrade to >= 3.5.4
+    Lazaros-MBP:darnbrokenrails lazaroherrera$ bundle-audit
+    Name: devise
+    Version: 2.2.8
+    Advisory: CVE-2015-8314
+    Criticality: Unknown
+    URL: http://blog.plataformatec.com.br/2016/01/improve-remember-me-cookie-expiration-in-devise/
+    Title: Devise Gem for Ruby Unauthorized Access Using Remember Me Cookie
+    Solution: upgrade to >= 3.5.4
 
-  Name: mail
-  Version: 2.5.4
-  Advisory: 131677
-  Criticality: Unknown
-  URL: http://www.mbsd.jp/Whitepaper/smtpi.pdf
-  Title: Mail Gem for Ruby vulnerable to SMTP Injection via recipient email addresses
-  Solution: upgrade to >= 2.6.0
+    Name: mail
+    Version: 2.5.4
+    Advisory: 131677
+    Criticality: Unknown
+    URL: http://www.mbsd.jp/Whitepaper/smtpi.pdf
+    Title: Mail Gem for Ruby vulnerable to SMTP Injection via recipient email addresses
+    Solution: upgrade to >= 2.6.0
 
-  Name: paperclip
-  Version: 4.1.0
-  Advisory: CVE-2015-2963
-  Criticality: Medium
-  URL: https://robots.thoughtbot.com/paperclip-security-release
-  Title: Paperclip Gem for Ruby vulnerable to content type spoofing
-  Solution: upgrade to >= 4.2.2
+    Name: paperclip
+    Version: 4.1.0
+    Advisory: CVE-2015-2963
+    Criticality: Medium
+    URL: https://robots.thoughtbot.com/paperclip-security-release
+    Title: Paperclip Gem for Ruby vulnerable to content type spoofing
+    Solution: upgrade to >= 4.2.2
 
-  Vulnerabilities found!
+    Vulnerabilities found!
 
