@@ -36,3 +36,185 @@ Care will be taken to provide "plain English" documentation, but this is really 
 
     Vulnerabilities found!
 
+# brakeman output
+    Lazaros-MBP:darnbrokenrails lazaroherrera$ brakeman
+    Loading scanner...
+    Processing application in /Users/lazaroherrera/Documents/GitHub/darnbrokenrails
+    Processing gems...
+    [Notice] Detected Rails 3 application
+    Processing configuration...
+    [Notice] Escaping HTML by default
+    Parsing files...
+    Processing initializers...
+    Processing libs...ed
+    Processing routes...          
+    Processing templates...       
+    Processing data flow in templates...
+    Processing models...          
+    Processing controllers...     
+    Processing data flow in controllers...
+    Indexing call sites...        
+    Running checks in parallel...
+     - CheckBasicAuth
+     - CheckBasicAuthTimingAttack
+     - CheckCrossSiteScripting
+     - CheckContentTag
+     - CheckCreateWith
+     - CheckDefaultRoutes
+     - CheckDeserialize
+     - CheckDetailedExceptions
+     - CheckDigestDoS
+     - CheckDynamicFinders
+     - CheckEscapeFunction
+     - CheckEvaluation
+     - CheckExecute
+     - CheckFileAccess
+     - CheckFileDisclosure
+     - CheckFilterSkipping
+     - CheckForgerySetting
+     - CheckHeaderDoS
+     - CheckI18nXSS
+     - CheckJRubyXML
+     - CheckJSONEncoding
+     - CheckJSONParsing
+     - CheckLinkTo
+     - CheckLinkToHref
+     - CheckMailTo
+     - CheckMassAssignment
+     - CheckMimeTypeDoS
+     - CheckModelAttrAccessible
+     - CheckModelAttributes
+     - CheckModelSerialize
+     - CheckNestedAttributes
+     - CheckNestedAttributesBypass
+     - CheckNumberToCurrency
+     - CheckQuoteTableName
+     - CheckRedirect
+     - CheckRegexDoS
+     - CheckRender
+     - CheckRenderDoS
+     - CheckRenderInline
+     - CheckResponseSplitting
+     - CheckRouteDoS
+     - CheckSafeBufferManipulation
+     - CheckSanitizeMethods
+     - CheckSelectTag
+     - CheckSelectVulnerability
+     - CheckSend
+     - CheckSendFile
+     - CheckSessionManipulation
+     - CheckSessionSettings
+     - CheckSimpleFormat
+     - CheckSingleQuotes
+     - CheckSkipBeforeFilter
+     - CheckSQL
+     - CheckSQLCVEs
+     - CheckSSLVerify
+     - CheckStripTags
+     - CheckSymbolDoSCVE
+     - CheckTranslateBug
+     - CheckUnsafeReflection
+     - CheckValidationRegex
+     - CheckWithoutProtection
+     - CheckXMLDoS
+     - CheckYAMLParsing
+    Checks finished, collecting results...
+    Generating report...
+
+    +BRAKEMAN REPORT+
+
+    Application path: /Users/lazaroherrera/Documents/GitHub/darnbrokenrails
+    Rails version: 3.2.22.5
+    Brakeman version: 3.6.2
+    Started at 2017-05-28 00:22:45 -0400
+    Duration: 0.136566 seconds
+    Checks run: BasicAuth, BasicAuthTimingAttack, ContentTag, CreateWith, CrossSiteScripting, DefaultRoutes, Deserialize, DetailedExceptions, DigestDoS, DynamicFinders, EscapeFunction, Evaluation, Execute, FileAccess, FileDisclosure, FilterSkipping, ForgerySetting, HeaderDoS, I18nXSS, JRubyXML, JSONEncoding, JSONParsing, LinkTo, LinkToHref, MailTo, MassAssignment, MimeTypeDoS, ModelAttrAccessible, ModelAttributes, ModelSerialize, NestedAttributes, NestedAttributesBypass, NumberToCurrency, QuoteTableName, Redirect, RegexDoS, Render, RenderDoS, RenderInline, ResponseSplitting, RouteDoS, SQL, SQLCVEs, SSLVerify, SafeBufferManipulation, SanitizeMethods, SelectTag, SelectVulnerability, Send, SendFile, SessionManipulation, SessionSettings, SimpleFormat, SingleQuotes, SkipBeforeFilter, StripTags, SymbolDoSCVE, TranslateBug, UnsafeReflection, ValidationRegex, WithoutProtection, XMLDoS, YAMLParsing
+
+
+    +SUMMARY+
+
+    +-------------------+---------+
+    | Scanned/Reported  | Total   |
+    +-------------------+---------+
+    | Controllers       | 2       |
+    | Models            | 4       |
+    | Templates         | 7       |
+    | Errors            | 0       |
+    | Security Warnings | 22 (19) |
+    +-------------------+---------+
+
+    +----------------------------+-------+
+    | Warning Type               | Total |
+    +----------------------------+-------+
+    | Attribute Restriction      | 4     |
+    | Basic Auth                 | 1     |
+    | Command Injection          | 1     |
+    | Cross Site Scripting       | 1     |
+    | Cross-Site Request Forgery | 1     |
+    | Dangerous Eval             | 1     |
+    | Dangerous Send             | 1     |
+    | Default Routes             | 1     |
+    | File Access                | 2     |
+    | Format Validation          | 1     |
+    | Information Disclosure     | 1     |
+    | Mass Assignment            | 1     |
+    | Redirect                   | 1     |
+    | Remote Code Execution      | 2     |
+    | SQL Injection              | 1     |
+    | SSL Verification Bypass    | 1     |
+    | Session Setting            | 1     |
+    +----------------------------+-------+
+
+
+    +SECURITY WARNINGS+
+
+    +------------+--------------------+--------------------------------+---------->>
+    | Confidence | Class              | Method                         | Warning T>>
+    +------------+--------------------+--------------------------------+---------->>
+    | High       | SoftwareController | index                          | Command I>>
+    | High       | SoftwareController | show                           | Dangerous>>
+    | High       | SoftwareController | execute_method                 | Dangerous>>
+    | High       |                    |                                | Default R>>
+    | High       | SoftwareController | upload_new_software_file       | File Acce>>
+    | High       |                    |                                | Informati>>
+    | High       | SoftwareController | get_cloud_link                 | Redirect >>
+    | High       | SoftwareController | upload_yaml_software_file      | Remote Co>>
+    | High       | SoftwareController | upload_marshaled_software_file | Remote Co>>
+    | High       | SoftwareController | index                          | SQL Injec>>
+    | High       | SoftwareController | confirm_software_expiration    | SSL Verif>>
+    | High       |                    |                                | Session S>>
+    | Medium     | SoftwareController | new                            | Mass Assi>>
+    | Weak       | SoftwareController | confirm_software_expiration    | File Acce>>
+    +------------+--------------------+--------------------------------+---------->>
+
+
+    Controller Warnings:
+
+    +------------+-----------------------+----------------------------+----------->>
+    | Confidence | Controller            | Warning Type               | Message   >>
+    +------------+-----------------------+----------------------------+----------->>
+    | High       | SoftwareController    | Basic Auth                 | Basic auth>>
+    | High       | ApplicationController | Cross-Site Request Forgery | 'protect_f>>
+    +------------+-----------------------+----------------------------+----------->>
+
+
+    Model Warnings:
+
+    +------------+-------------------+-----------------------+-------------------->>
+    | Confidence | Model             | Warning Type          | Message            >>
+    +------------+-------------------+-----------------------+-------------------->>
+    | High       | ApplicationRecord | Attribute Restriction | Mass assignment is >>
+    | High       | CloudSoftware     | Attribute Restriction | Mass assignment is >>
+    | High       | Purchaser         | Attribute Restriction | Mass assignment is >>
+    | High       | Software          | Format Validation     | Insufficient valida>>
+    | Medium     | Software          | Attribute Restriction | attr_accessible is >>
+    +------------+-------------------+-----------------------+-------------------->>
+
+
+    View Warnings:
+
+    +------------+-----------------------------------------+---------------------->>
+    | Confidence | Template                                | Warning Type         >>
+    +------------+-----------------------------------------+---------------------->>
+    | High       | software/show (SoftwareController#show) | Cross Site Scripting >>
+    +------------+-----------------------------------------+---------------------->>
