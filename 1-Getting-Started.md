@@ -166,7 +166,7 @@ You can go back up one folder by typing `cd ..` and confirm you are back by typi
 
 ## Getting to the Rails folder
 
-By default, newer version Github Desktop will download your projects in your home folder under a folder called "Github" under "Documents". Older versions of Github Desktop used to place your projects right at the home folder, just run an `ls` command and check visually for the folder.
+By default, newer versions of Github Desktop will download your projects in your home folder under a folder called "Github" under "Documents". Older versions of Github Desktop used to place your projects right at the home folder, just run an `ls` command and check visually for the folder.
 ![ls_command](http://i.imgur.com/0A4bRcu.png)
 
 You can use the `cd Documents/Github/darnbrokenrails` command to get you to the folder.
