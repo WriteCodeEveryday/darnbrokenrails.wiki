@@ -91,6 +91,8 @@ Before we do, let's have a bit of training to make the following sections easier
 You may also drag the Terminal entry in the search results to the icon bar at the bottom of your Mac's screen to keep it there for easier access.
 ![Mission Accomplished](http://i.imgur.com/EkRnKXX.png)
 
+When running commands in the terminal, you need to press "Enter" or "Return" after you type the command.
+
 ## Install a modern version of ruby
 
 Installing a new version of ruby is easy but being able to install multiple versions for testing different projects is even better. We will be doing this with [RVM (Ruby Version Manager)](https://rvm.io/).
@@ -104,11 +106,13 @@ Installing a new version of ruby is easy but being able to install multiple vers
 
 ![Install RVM](http://i.imgur.com/88A1Hkc.png)
 
-3) Install a version of Ruby - At the time of writing, 2.4.0 was a decent version.
+3) Install a version of Ruby - At the time of writing, 2.4.0 was a decent version (get coffee, this takes forever)
 
     `rvm install 2.4.0`
 
 ![Install Ruby]([Imgur](http://i.imgur.com/ImSHbxK.png)
+
+You can have RVM use it by default by running `rvm default 2.4.0` followed by `rvm use 2.4.0`
 
 ## Install Homebrew
 
@@ -136,4 +140,42 @@ Installing a new version of ruby is easy but being able to install multiple vers
 
 ![Install Bundler](http://i.imgur.com/wSEz5Jq.png)
 
-# Basic linux knowledge
+# Basic terminal knowledge
+
+There are mountains and mountains of information relating to the terminal. My main objective is to get you to be comfortable moving around, get you to the Rails folder and install all of your requirements using bundler.
+
+## Moving around folders
+
+By default, the terminal will place you at the "home" folder. This is your user folder and should have the same name as your username when logging into your computer.
+
+![Default](http://i.imgur.com/EkRnKXX.png) 
+
+You can see what folders are available by typing `ls` which stands for "list directory contents"
+
+![ls_command](http://i.imgur.com/0A4bRcu.png)
+
+You can go into a folder by typing `cd` followed by the folder's name. For example, I will move into the activescratcher folder and see what's there using `ls`.
+
+Quick Tip: If you use the "Tab" key halfway through typing the folder's name, the terminal can give you suggestions or autofill the rest of a long folder name. This saves you typing and reduces the risk of RSI.
+
+![cd_then_ls](http://i.imgur.com/7m7ueCL.png)
+
+You can go back up one folder by typing `cd ..` and confirm you are back by typing `ls` again.
+
+![back_to_home](http://i.imgur.com/i3ukcdB.png)
+
+## Getting to the Rails folder
+
+By default, newer version Github Desktop will download your projects in your home folder under a folder called "Github" under "Documents". Older versions of Github Desktop used to place your projects right at the home folder, just run an `ls` command and check visually for the folder.
+![ls_command](http://i.imgur.com/0A4bRcu.png)
+
+You can use the `cd Documents/Github/darnbrokenrails` command to get you to the folder.
+![cd_command_to_project](http://i.imgur.com/uswzqll.png)
+
+## Using bundler to install all of your dependencies.
+
+As you saw above, bundler is used to get all of the requirements for an application.
+You can install the dependencies by running the terminal command `bundle install` inside your project folder.
+![running bundle install](http://i.imgur.com/QU7IEJj.png)
+
+Depending on how many dependencies there are, this may take a while.
