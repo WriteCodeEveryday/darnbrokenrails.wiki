@@ -18,7 +18,7 @@ Additionally, they should have an installation of:
 2) brakeman
 3) rails-bestpractices
 
-If the previous does not sound like you, maybe you should head to the "Installing Tools" page.
+If the previous does not sound like you, maybe you should head to the ["Installing the Tools"](https://github.com/WriteCodeEveryday/darnbrokenrails/wiki/2-Installing-the-Tools) page.
 
 Care will be taken to provide "plain English" documentation, but without using excessive "nerd English".
 There will very few pictures in this page, I will show just the first few lines. The complete execution logs will go under "Execution Output"
