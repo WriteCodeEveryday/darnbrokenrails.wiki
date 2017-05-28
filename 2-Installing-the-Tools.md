@@ -12,7 +12,7 @@ The assumption is that they additionally have
 3) "know how to open their local Terminal in their MacBook and install / execute command-line software"
 4) "an understanding of basic Linux functions / how to navigate folders"
 
-If the previous does not sound like you, maybe you should head to the "Getting Started" page
+If the previous does not sound like you, maybe you should head to the ["Getting Started"](https://github.com/WriteCodeEveryday/darnbrokenrails/wiki/1-Getting-Started) page
 
 Care will be taken to provide "plain English" documentation, but without using excessive "nerd English". Pictures will only be added for sections that are not showing in the "Getting Started" page.
 
