@@ -29,7 +29,7 @@ The installation process is fairly straight forward but I will be documenting it
 3) Open the File
 ![Open the File](http://i.imgur.com/iSbZv6w.png)
 
-4) Click the Search Icon
+4) Click the Search Icon (the little magnifier)
 ![Click the Search Icon](http://i.imgur.com/mK3RCPB.png)
 
 5) Type Applications
