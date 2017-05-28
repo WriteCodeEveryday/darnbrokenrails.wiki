@@ -218,3 +218,35 @@ Care will be taken to provide "plain English" documentation, but this is really 
     +------------+-----------------------------------------+---------------------->>
     | High       | software/show (SoftwareController#show) | Cross Site Scripting >>
     +------------+-----------------------------------------+---------------------->>
+
+# rails-best-practices output
+You should really read the rails-best-practices site. This tool is a little unpredictable (certain things I did are not picked up), so you should read the whole thing (it's nine pages, a decent weekend's worth of reading).
+
+    Lazaros-MBP:darnbrokenrails lazaroherrera$ rails_best_practices .
+    Source Code: |======================================================================================================|
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/db/schema.rb:30 - always add db index (softwares => [purchaser_id])
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/views/software/show.html.erb:11 - law of demeter
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/controllers/software_controller.rb:33 - move model logic into model (Software use_count > 4)
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/controllers/software_controller.rb:138 - move model logic into model (uri use_count > 4)
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/controllers/software_controller.rb:156 - Don't rescue Exception
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/config/routes.rb:14 - not use default route
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/models/application_record.rb:1 - protect mass assignment
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/models/purchaser.rb:4 - protect mass assignment
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/helpers/software_helper.rb:1 - remove empty helpers
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/controllers/software_controller.rb:122 - remove unused methods (SoftwareController#upload_yaml_software_file)
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/models/software.rb:28 - remove unused methods (Software#get_link)
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/Gemfile:8 - remove trailing whitespace
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/models/software.rb:7 - remove trailing whitespace
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/controllers/software_controller.rb:4 - remove trailing whitespace
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/config/environments/production.rb:19 - remove trailing whitespace
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/config/routes.rb:4 - remove trailing whitespace
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/db/migrate/20170526183721_add_cloud_to_software.rb:4 - remove trailing whitespace
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/views/layouts/application.html.erb:7 - remove trailing whitespace
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/views/software/_core.html.erb:5 - remove trailing whitespace
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/views/software/edit.html.erb:7 - remove trailing whitespace
+    /Users/lazaroherrera/Documents/GitHub/darnbrokenrails/app/views/software/new.html.erb:7 - remove trailing whitespace
+
+    Please go to http://rails-bestpractices.com to see more useful Rails Best Practices.
+
+    Found 21 warnings.
+
