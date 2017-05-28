@@ -5,7 +5,7 @@ This page has been written at the "informational" level, with the assumptions th
 1) "no commands will be executed"
 2) "no explanations will be given since they exist in the original code"
 
-Care will be taken to provide "plain English" documentation, but this is really just a raw dump of the output of the tools. Aside from running the tools, it is recommended to search through the code (sections that are compromised will be clearly marked with "XXX".
+Care will be taken to provide "plain English" documentation, but this is really just a raw dump of the output of the tools. Aside from running the tools, it is recommended to search through the code (sections that are compromised will be clearly marked with "XXX").
 
 # bundler-audit output
 
