@@ -21,26 +21,37 @@ You can download [Github Desktop](https://desktop.github.com/) at the link.
 The installation process is fairly straight forward but I will be documenting it below.
 
 1) Click Download
+[Imgur](http://i.imgur.com/Xb52DHM.png)
 
 2) Wait For the Download to Complete
+[Imgur](http://i.imgur.com/hqxK6yI.png)
 
 3) Open the File
+[Imgur](http://i.imgur.com/iSbZv6w.png)
 
 4) Click the Search Icon
+[Imgur](http://i.imgur.com/mK3RCPB.png)
 
 5) Type Applications
+[Imgur](http://i.imgur.com/UWSFkRo.png)
 
 6) Drag the Application to the Folder
+[Imgur](http://i.imgur.com/UeSUZRI.png)
 
 7) Double Click to Open
+[Imgur](http://i.imgur.com/VNcKEr8.png)
 
-8) Click 'Sign into Github'
+8) Click 'Sign into Github.com'
+[Imgur](http://i.imgur.com/tvXaLLc.png)
 
 9) Click 'Sign in Using your Browser'
+[Imgur](http://i.imgur.com/ClRj3Rp.png)
 
 10) Click 'Authorize Desktop'
+[Imgur](http://i.imgur.com/1pzSM5U.png)
 
 11) Mission Accomplished.
+[Imgur](http://i.imgur.com/8GerHup.png)
 
 # Downloading the Repository
 
