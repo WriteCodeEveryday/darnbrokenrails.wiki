@@ -55,6 +55,20 @@ The installation process is fairly straight forward but I will be documenting it
 ![Mission Accomplished.](http://i.imgur.com/8GerHup.png)
 
 # Downloading the Repository
+1) Head to the project main page and click "clone or download"
+![Click 'clone or download'](http://i.imgur.com/nk2WQFN.png)
+
+2) Click 'Open in Desktop'
+![Open in Desktop](http://i.imgur.com/aCR5fv3.png)
+
+3) Click 'Open Github Desktop'
+![Open Github Desktop](http://i.imgur.com/5Y9zfwX.png)
+
+4) Click 'Clone'
+![Click Clone](http://i.imgur.com/mCoR9xo.png)
+
+5) Mission Accomplished
+![Mission Accomplished](http://i.imgur.com/7xiiz2C.png)
 
 # Updating your Ruby and installing Homebrew
 
