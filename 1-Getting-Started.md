@@ -17,6 +17,7 @@ Care will be taken to provide "plain English" documentation, but without using e
 # Installing Github Desktop
 
 You can download [Github Desktop](https://desktop.github.com/) at the link.
+
 The installation process is fairly straight forward but I will be documenting it below.
 
 1) Click Download
