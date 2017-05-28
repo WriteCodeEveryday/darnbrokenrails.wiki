@@ -98,10 +98,30 @@ Installing a new version of ruby is easy but being able to install multiple vers
 1) Open a terminal session
 ![Open a terminal session](http://i.imgur.com/EkRnKXX.png)
 
-2) 
+2) Execute the command - I have dragged it below for easier access.
+    \curl -sSL https://get.rvm.io | bash -s stable
+![Install RVM](http://i.imgur.com/88A1Hkc.png)
 
 ## Install Homebrew
 
+[Homebrew](https://brew.sh/) is not necessarily required to run this project, but it works great when you need a tool or something else for doing Rails development. Anything sexy from Linux that is missing on your MacBook can be installed using Homebrew. It is recommended for installation but not required.
+
+1) Open a terminal session
+![Open a terminal session](http://i.imgur.com/EkRnKXX.png)
+
+2) Execute the command - I have dragged it below for easier access.
+    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+![Install Homebrew](http://i.imgur.com/bV3xUNm.png)
+
 ## Install Bundler
+
+[Bundler](https://bundler.io/) is one of the most used Ruby gem managers. It is used to ensure everything you need to run a project is installed quickly and effectively.
+
+1) Open a terminal session
+![Open a terminal session](http://i.imgur.com/EkRnKXX.png) 
+
+2) Execute the command - I have dragged it below for easier access.
+    gem install bundler
+![Install Bundler](http://i.imgur.com/wSEz5Jq.png)
 
 # Basic linux knowledge
