@@ -104,6 +104,12 @@ Installing a new version of ruby is easy but being able to install multiple vers
 
 ![Install RVM](http://i.imgur.com/88A1Hkc.png)
 
+3) Install a version of Ruby - At the time of writing, 2.4.0 was a decent version.
+
+    `rvm install 2.4.0`
+
+![Install Ruby]([Imgur](http://i.imgur.com/ImSHbxK.png)
+
 ## Install Homebrew
 
 [Homebrew](https://brew.sh/) is not necessarily required to run this project, but it works great when you need a tool or something else for doing Rails development. Anything sexy from Linux that is missing on your MacBook can be installed using Homebrew. It is recommended for installation but not required.
