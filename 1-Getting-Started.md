@@ -100,7 +100,7 @@ Installing a new version of ruby is easy but being able to install multiple vers
 
 2) Execute the command - I have dragged it below for easier access.
     
-    \curl -sSL https://get.rvm.io | bash -s stable
+    `\curl -sSL https://get.rvm.io | bash -s stable`
 
 ![Install RVM](http://i.imgur.com/88A1Hkc.png)
 
@@ -113,7 +113,7 @@ Installing a new version of ruby is easy but being able to install multiple vers
 
 2) Execute the command - I have dragged it below for easier access.
     
-    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 ![Install Homebrew](http://i.imgur.com/bV3xUNm.png)
 
@@ -126,7 +126,7 @@ Installing a new version of ruby is easy but being able to install multiple vers
 
 2) Execute the command - I have dragged it below for easier access.
     
-    gem install bundler
+    `gem install bundler`
 
 ![Install Bundler](http://i.imgur.com/wSEz5Jq.png)
 
