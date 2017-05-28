@@ -3,13 +3,17 @@ This is the second page of the wiki, and will deal with the installation of tool
 This page has been written at the "highly technical manager" level, with the assumptions that they
 
 "know what Github is"
+
 "know what code is"
 
 The assumption is that they additionally have
 
 "a copy of Github Desktop"
+
 "an updated version of ruby"
+
 "know how to open their local Terminal in their MacBook and install / execute command-line software"
+
 "an understanding of basic Linux functions / how to navigate folders"
 
 If the previous does not sound like you, maybe you should head to the "Getting Started" page
